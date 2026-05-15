@@ -110,42 +110,83 @@
 </head>
 <body class="font-body-md text-body-md overflow-x-hidden">
 <!-- TopNavBar -->
-<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-8 h-20 max-w-[1280px] mx-auto bg-[#fdfcfb] dark:bg-stone-950 border-b border-stone-200 dark:border-stone-800">
+<header class="fixed top-0 left-0 w-full z-50 bg-[#fdfcfb] border-b border-stone-200">
 
-<div class="flex items-center">
-    <div class="flex items-center gap-4">
+<nav class="w-full px-8 h-20 flex items-center justify-between relative">
+
+<!-- KIRI -->
+<div class="flex items-center gap-4">
 
 <a href="loyalti&userprofil.html"
-class="flex items-center text-[#4A6741] hover:opacity-70 transition">
-
+class="text-[#4A6741] hover:opacity-70 transition">
 <span class="material-symbols-outlined">
 arrow_back
 </span>
-
 </a>
 
 <div class="flex items-center">
-<img alt="LokFashion Logo" class="h-10 w-auto" data-alt="minimalist logo for LokFashion fashion brand with clean typography and organic leaf shape emblem" src="image/logo.jpeg"/>
-<span class="ml-2 text-2xl font-serif font-bold tracking-tight text-[#4A6741] dark:text-[#6a8a5f]">LokFashion</span>
+<img src="image/logo.jpeg"
+class="h-10 w-auto rounded-full">
+
+<span class="ml-2 text-2xl font-serif font-bold text-[#4A6741]">
+LokFashion
+</span>
 </div>
-<nav class="hidden md:flex gap-6">
-<a class="font-serif font-light text-stone-500 dark:text-stone-400 hover:text-[#4A6741] transition-all duration-200" href="#">Shop</a>
-<a class="font-serif font-light text-stone-500 dark:text-stone-400 hover:text-[#4A6741] transition-all duration-200" href="#">LokSeller</a>
-<a class="font-serif font-light text-stone-500 dark:text-stone-400 hover:text-[#4A6741] transition-all duration-200" href="#">Impact</a>
-<a class="font-serif font-light text-stone-500 dark:text-stone-400 hover:text-[#4A6741] transition-all duration-200" href="#">Journal</a>
-</nav>
+
 </div>
+
+
+<!-- TENGAH -->
+<div class="absolute left-1/2 -translate-x-1/2 hidden md:flex items-center gap-10">
+
+<a href="#"
+class="font-serif text-stone-500 hover:text-[#4A6741] transition">
+Shop
+</a>
+
+<a href="#"
+class="font-serif text-stone-500 hover:text-[#4A6741] transition">
+LokSeller
+</a>
+
+<a href="#"
+class="font-serif text-stone-500 hover:text-[#4A6741] transition">
+Impact
+</a>
+
+<a href="#"
+class="font-serif text-stone-500 hover:text-[#4A6741] transition">
+Journal
+</a>
+
+</div>
+
+
+<!-- KANAN -->
 <div class="flex items-center gap-6 text-[#4A6741]">
-<button class="material-symbols-outlined cursor-pointer hover:opacity-80 transition-opacity" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</button>
-<button class="material-symbols-outlined cursor-pointer hover:opacity-80 transition-opacity" data-icon="shopping_cart">shopping_cart</button>
-<button class="material-symbols-outlined cursor-pointer hover:opacity-80 transition-opacity" data-icon="person">person</button>
+
+<button class="material-symbols-outlined"
+style="font-variation-settings:'FILL' 1;">
+favorite
+</button>
+
+<button class="material-symbols-outlined">
+shopping_cart
+</button>
+
+<button class="material-symbols-outlined">
+person
+</button>
+
 </div>
+
+</nav>
 </header>
 <main class="pt-32 pb-xl max-w-[1280px] mx-auto px-8">
 <!-- Wishlist Header -->
 <section class="mb-lg">
 <h1 class="font-h1 text-h1 text-on-surface mb-xs">My Wishlist</h1>
-<p class="font-body-lg text-body-lg text-outline">Items you've consciously selected for your collection.</p>
+<p class="font-body-lg text-body-lg text-outline">Barang yang telah Anda pilih untuk koleksi Anda.</p>
 </section>
 <!-- Wishlist Grid -->
 <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-lg mb-xl">
@@ -220,8 +261,8 @@ arrow_back
 <section class="mt-xl">
 <div class="flex justify-between items-end mb-md">
 <div>
-<h2 class="font-h2 text-h2 text-on-surface">Recommended for You</h2>
-<p class="font-body-md text-body-md text-outline">Selected based on your sustainable preferences.</p>
+<h2 class="font-h2 text-h2 text-on-surface">Rekomendasi untuk kamu</h2>
+<p class="font-body-md text-body-md text-outline">Dipilih berdasarkan preferensi Anda.</p>
 </div>
 <a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="#">View All Shop</a>
 </div>
@@ -266,37 +307,23 @@ arrow_back
 </section>
 </main>
 <!-- Footer -->
-<footer class="bg-stone-100 dark:bg-stone-900 w-full mt-24 py-12 border-t border-stone-200 dark:border-stone-800">
-<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-8 max-w-[1280px] mx-auto">
+<footer class="bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 mt-auto">
+<div class="max-w-[1280px] mx-auto py-12 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
+<div class="flex flex-col gap-6">
+<div class="text-lg font-serif font-bold text-emerald-900 dark:text-emerald-300" style="">LokFashion</div>
+<p class="font-body-md text-stone-500 max-w-sm normal-case tracking-normal" style="">LokFashion berkomitmen untuk membantu pendapatan UMKM lokal dan pengurangan limbah tekstil.</p>
+<div class="font-serif text-xs uppercase tracking-widest text-stone-400" style="">© 2026 LokFashion preloved lokal UMKM</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
 <div class="flex flex-col gap-4">
-<span class="text-lg font-serif font-bold text-[#4A6741] dark:text-[#6a8a5f]">LokFashion</span>
-<p class="font-serif text-sm tracking-wide text-stone-600 dark:text-stone-400">© 2026 LokFashion. Consciously Crafted.</p>
-<div class="flex gap-4 mt-2">
-<span class="material-symbols-outlined text-[#4A6741] cursor-pointer" data-icon="facebook">social_leaderboard</span>
-<span class="material-symbols-outlined text-[#4A6741] cursor-pointer" data-icon="instagram">retweet</span>
+<span class="font-label-caps text-label-caps text-emerald-900 dark:text-emerald-300" style="">Jelajahi</span>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Laporan keberlanjutan</a>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Bergabung sebagai penjual</a>
 </div>
-</div>
-<div>
-<h5 class="font-label-caps text-label-caps text-[#4A6741] mb-4">Discovery</h5>
-<ul class="flex flex-col gap-2">
-<li><a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#4A6741] hover:underline transition-all" href="#">Our Story</a></li>
-<li><a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#4A6741] hover:underline transition-all" href="#">Sustainability Report</a></li>
-<li><a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#4A6741] hover:underline transition-all" href="#">Loksell Directory</a></li>
-</ul>
-</div>
-<div>
-<h5 class="font-label-caps text-label-caps text-[#4A6741] mb-4">Customer Care</h5>
-<ul class="flex flex-col gap-2">
-<li><a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#4A6741] hover:underline transition-all" href="#">Shipping &amp; Returns</a></li>
-<li><a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#4A6741] hover:underline transition-all" href="#">Privacy Policy</a></li>
-</ul>
-</div>
-<div>
-<h5 class="font-label-caps text-label-caps text-[#4A6741] mb-4">Newsletter</h5>
-<p class="font-serif text-sm tracking-wide text-stone-600 mb-4">Join our community for slow fashion updates.</p>
-<div class="flex border-b border-stone-300 pb-2">
-<input class="bg-transparent border-none focus:ring-0 w-full text-sm font-serif" placeholder="Email address" type="email"/>
-<button class="material-symbols-outlined text-[#4A6741]" data-icon="arrow_forward">arrow_forward</button>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-emerald-900 dark:text-emerald-300" style="">Dukungan</span>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Kebijakan Pengiriman</a>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Hubungi kami</a>
 </div>
 </div>
 </div>

@@ -174,48 +174,48 @@
 <body
     class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
     <!-- TopNavBar -->
-    <header class="sticky top-0 z-50 bg-stone-50/95 backdrop-blur-sm border-b border-stone-200">
-        <div class="max-w-[1280px] mx-auto px-12 h-20 flex items-center justify-between w-full">
-            <div class="text-2xl font-serif italic font-bold text-emerald-900">
-                <div class="flex items-center gap-2" style=""><img alt="LokFashion Logo"
-                        class="h-8 w-auto object-contain" src="image/logo.jpeg" style="">LokFashion</div>
-            </div>
-            <nav class="hidden md:flex items-center gap-8 font-serif text-sm tracking-tight">
-                <a class="text-stone-600 hover:text-emerald-700 transition-colors" href="home.html">Home</a>
-                <a class="text-stone-600 hover:text-emerald-700 transition-colors" href="shop.html">Shop</a>
-                <a class="text-emerald-800 border-b-2 border-emerald-800 pb-1 font-semibold" href="mixandmatch.html"
-                    style="">Mix &amp; Match</a>
-                <a class="text-stone-600 hover:text-emerald-700 transition-colors" href="ecoeducation.html"
-                    style="">Eco-Education</a>
-            </nav>
-            <div class="flex items-center gap-6">
-                <div class="relative hidden lg:block">
-                    <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-stone-400"
-                        style="">search</span>
-                    <input
-                        class="pl-10 pr-4 py-2 bg-stone-100 border-none rounded-full text-sm focus:ring-1 focus:ring-primary w-64"
-                        placeholder="Search curated goods..." type="text">
-                </div>
-                <div class="flex items-center gap-4 text-emerald-800">
-                    <button class="cursor-pointer active:scale-95 transition-transform" style=""><span
-                            class="material-symbols-outlined" style="">location_on</span></button>
-                    <button class="cursor-pointer active:scale-95 transition-transform" style=""><span
-                            class="material-symbols-outlined" style="">shopping_basket</span></button>
-                    <button class="cursor-pointer active:scale-95 transition-transform" style=""><span
-                            class="material-symbols-outlined" style="">account_circle</span></button>
-                </div>
-            </div>
-        </div>
-    </header>
-    <main class="max-w-[1280px] mx-auto px-12 py-12">
+    <header class="bg-stone-50/95 dark:bg-stone-950/95 backdrop-blur-sm fixed top-0 w-full z-50 border-b border-stone-200 dark:border-stone-800 shadow-[0_2px_10px_-3px_rgba(78,54,41,0.05)]">
+<nav class="w-full px-8 h-20 flex items-center justify-between relative">
+<!-- KIRI -->
+<div class="flex items-center"><img src="image/logo.jpeg"alt="LokFashion Logo"class="h-12 w-12 object-cover rounded-full"><span class="text-2xl font-serif font-bold text-emerald-900 dark:text-emerald-100">LokFashion</span>
+</a>
+</div>
+<!-- TENGAH -->
+<div class="absolute left-1/2 -translate-x-1/2 hidden md:flex items-center gap-12 font-serif text-base"><a href="home.html"
+class="text-stone-600 hover:text-emerald-700 transition-colors">Home
+</a>
+<a href="shop.html"class="text-stone-600 hover:text-emerald-700 transition-colors">Shop</a>
+<a href="mixandmatch.html"class="text-emerald-800 border-b-2 border-emerald-800 pb-1 font-semibold">Mix & Match
+</a>
+<a href="ecoeducation.html"class="text-stone-600 hover:text-emerald-700 transition-colors">Eco-Education
+</a>
+</a>
+</div>
+<!-- KANAN -->
+<div class="flex items-center gap-6">
+<!-- Search -->
+<div class="hidden lg:flex items-center bg-stone-100/50 dark:bg-stone-900/50 px-4 py-2 rounded-full border border-outline-variant gap-2">
+<span class="material-symbols-outlined text-stone-500 text-sm">search</span>
+<input
+type="text"placeholder="Cari preloved..."class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-stone-400">
+</div>
+<!-- Icons -->
+<div class="flex items-center gap-4 text-emerald-800 dark:text-emerald-400"></span><a href="lokasi.html">
+<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full">location_on</span>
+<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full">shopping_basket</span><a href="profil.html">
+<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full">account_circle</span>
+</a>
+</div>
+</div>
+</nav>
+</header>
+<main class="max-w-[1280px] mx-auto px-12 pt-24 pb-12">
         <!-- Hero Section & Title -->
         <div class="mb-12">
             <span class="font-label-caps text-label-caps text-secondary mb-2 block uppercase tracking-widest"
-                style="">Interactive Studio</span>
+                style="">Studio Interaktif</span>
             <h1 class="font-h1 text-h1 text-on-surface mb-4" style="">Mix &amp; Match Canvas</h1>
-            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl" style="">Create your ethical
-                wardrobe. Experiment with LokSeller pieces and preloved finds to build a look that respects both
-                style and the planet.</p>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl" style="">Eksperimenkan gaya dengan item preloved pilihan anda untuk menciptakan look yang autenti dan stylish</p>
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <!-- Mix & Match Canvas -->
@@ -224,10 +224,10 @@
                 <div class="absolute top-6 left-6 flex gap-3">
                     <span
                         class="bg-primary text-on-primary px-4 py-2 rounded-full font-label-caps text-[10px] uppercase"
-                        style="">Active Look: Custom Look</span>
+                        style="">Tampilan Aktif: Tampilan Kustom</span>
                     <button onclick="clearCanvas()"
                         class="bg-white/80 backdrop-blur shadow-sm border border-stone-200 px-4 py-2 rounded-full font-label-caps text-[10px] uppercase hover:bg-white hover:text-red-600 transition-colors"
-                        style="">Clear All</button>
+                        style="">Hapus Semua</button>
                 </div>
                 <!-- Central Canvas Area -->
                 <div class="flex flex-col items-center justify-center h-full mt-4">
@@ -397,13 +397,12 @@
                             style="">
                         <div>
                             <p class="font-bold text-on-secondary-container" style="">Siti Nurbaya</p>
-                            <p class="text-xs text-on-secondary-container/80" style="">Local Maker • Verified</p>
+                            <p class="text-xs text-on-secondary-container/80" style="">Lokseller • Terverifikasi</p>
                         </div>
                     </div>
-                    <p class="text-sm text-on-secondary-container mb-4 italic" style="">"The blazer in your look is
-                        crafted from hand-loomed Jogja linen, colored with natural plant dyes."</p>
+                    <p class="text-sm text-on-secondary-container mb-4 italic" style="">"Outfit ini punya karakter banget, kelihatan curated dan berkelas."</p>
                     <a class="text-xs font-bold uppercase tracking-widest text-primary border-b border-primary pb-0.5"
-                        href="#" style="">Read Story</a>
+                        href="#" style="">Baca Cerita</a>
                 </div>
             </div>
         </div>
@@ -411,14 +410,14 @@
         <section class="mt-24">
             <div class="flex items-end justify-between mb-12">
                 <div>
-                    <span class="font-label-caps text-secondary mb-2 block uppercase tracking-widest" style="">Community
-                        Gallery</span>
+                    <span class="font-label-caps text-secondary mb-2 block uppercase tracking-widest" style="">Komunitas
+Galeri</span>
                     <h2 class="font-h2 text-h2" style="">Inspirasi Gaya</h2>
                 </div>
                 <button
                     class="flex items-center gap-2 text-stone-500 hover:text-primary transition-colors font-label-caps"
                     style="">
-                    View All Gallery
+                    Lihat semua galeri
                     <span class="material-symbols-outlined" style="">trending_flat</span>
                 </button>
             </div>
@@ -485,39 +484,28 @@
         </section>
     </main>
     <!-- Footer -->
-    <footer class="bg-stone-100 border-t border-stone-200 mt-24">
-        <div class="max-w-[1280px] mx-auto py-12 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
-            <div>
-                <div class="text-lg font-serif font-bold text-emerald-900 mb-4">
-                    <div class="flex items-center gap-2" style=""><img alt="LokFashion Logo"
-                            class="h-6 w-auto object-contain" src="image/logo.jpeg" style="">LokFashion</div>
-                </div>
-                <p class="text-stone-500 text-sm max-w-sm mb-6 leading-relaxed" style="">
-                    Supporting local UMKM artisans through a conscious marketplace. Every purchase contributes to a more
-                    sustainable fashion future.
-                </p>
-                <p class="font-serif text-xs uppercase tracking-widest text-emerald-900" style="">
-                    © 2026 Lokfashion preloved Local UMKM. Crafted with consciousness.
-                </p>
-            </div>
-            <div class="grid grid-cols-2 gap-8">
-                <div class="flex flex-col gap-3">
-                    <span class="font-label-caps text-[10px] text-stone-400 mb-2" style="">Company</span>
-                    <a class="font-serif text-xs uppercase tracking-widest text-stone-500 hover:text-emerald-700 transition-opacity"
-                        href="#" style="">Sustainability Report</a>
-                    <a class="font-serif text-xs uppercase tracking-widest text-stone-500 hover:text-emerald-700 transition-opacity"
-                        href="#" style="">Join as Seller</a>
-                </div>
-                <div class="flex flex-col gap-3">
-                    <span class="font-label-caps text-[10px] text-stone-400 mb-2" style="">Support</span>
-                    <a class="font-serif text-xs uppercase tracking-widest text-stone-500 hover:text-emerald-700 transition-opacity"
-                        href="#" style="">Shipping Policy</a>
-                    <a class="font-serif text-xs uppercase tracking-widest text-stone-500 hover:text-emerald-700 transition-opacity"
-                        href="#" style="">Contact Us</a>
-                </div>
-            </div>
-        </div>
-    </footer>
+   <footer class="bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 mt-auto">
+<div class="max-w-[1280px] mx-auto py-12 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
+<div class="flex flex-col gap-6">
+<div class="text-lg font-serif font-bold text-emerald-900 dark:text-emerald-300" style="">LokFashion</div>
+<p class="font-body-md text-stone-500 max-w-sm normal-case tracking-normal" style="">LokFashion berkomitmen untuk membantu pendapatan UMKM lokal dan pengurangan limbah tekstil.</p>
+<div class="font-serif text-xs uppercase tracking-widest text-stone-400" style="">© 2026 LokFashion preloved lokal UMKM</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-emerald-900 dark:text-emerald-300" style="">Jelajahi</span>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Laporan keberlanjutan</a>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Bergabung sebagai penjual</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-emerald-900 dark:text-emerald-300" style="">Dukungan</span>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Kebijakan Pengiriman</a>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Hubungi kami</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
 
     <!-- Logic Script for Mix & Match -->
     <script>

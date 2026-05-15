@@ -110,22 +110,81 @@
 </head>
 <body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
 <!-- TopAppBar -->
-<header class="bg-[#F9F7F2] dark:bg-[#1A1A1A] docked full-width top-0 border-b border-stone-200 dark:border-stone-800 z-50 sticky">
-<div class="flex justify-between items-center w-full px-6 py-4 max-w-[1280px] mx-auto">
-<div class="flex items-center gap-4">
-<img alt="LokFashion Logo" class="h-8 w-auto" data-alt="Minimalist logo for LokFashion featuring an abstract leaf and needle motif in sage green and earthy brown" src="image/logo.jpeg"/>
-<span class="text-2xl font-serif font-bold tracking-tight text-[#4A6741] dark:text-[#8AA682] font-h2">LokFashion</span>
+<header class="bg-stone-50/95 backdrop-blur-sm sticky top-0 z-50 border-b border-stone-200 shadow-[0_2px_10px_-3px_rgba(78,54,41,0.05)]">
+
+<nav class="w-full px-8 h-20 flex items-center justify-between relative">
+
+<!-- KIRI -->
+<div class="flex items-center gap-3">
+<img src="image/logo.jpeg"
+class="h-12 w-12 rounded-full object-cover">
+
+<span class="text-2xl font-serif font-bold text-emerald-900">
+LokFashion
+</span>
 </div>
-<nav class="hidden md:flex gap-8">
-<a class="text-stone-500 hover:text-[#4A6741] transition-colors font-label-caps text-label-caps" href="#">Shop</a>
-<a class="text-stone-500 hover:text-[#4A6741] transition-colors font-label-caps text-label-caps" href="#">LokSeller</a>
-<a class="text-stone-500 hover:text-[#4A6741] transition-colors font-label-caps text-label-caps" href="#">Our Impact</a>
+
+
+<!-- TENGAH -->
+<div class="absolute left-1/2 -translate-x-1/2 hidden md:flex items-center gap-12 font-serif text-base">
+
+<a href="home.html"
+class="text-stone-600 hover:text-emerald-700">
+Home
+</a>
+
+<a href="shop.html"
+class="text-emerald-800 border-b-2 border-emerald-800 pb-1 font-semibold">
+Shop
+</a>
+
+<a href="mixandmatch.html"
+class="text-stone-600 hover:text-emerald-700">
+Mix & Match
+</a>
+
+<a href="ecoeducation.html"
+class="text-stone-600 hover:text-emerald-700">
+Eco-Education
+</a>
+
+</div>
+
+
+<!-- KANAN -->
+<div class="flex items-center gap-6">
+
+<!-- Search -->
+<div class="hidden lg:flex items-center bg-stone-100/50 px-4 py-2 rounded-full border border-stone-300 gap-2">
+<span class="material-symbols-outlined text-stone-500 text-sm">
+search
+</span>
+
+<input
+type="text"
+placeholder="Cari preloved..."
+class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-stone-400">
+</div>
+
+<!-- Icons -->
+<div class="flex items-center gap-4 text-emerald-800">
+
+<span class="material-symbols-outlined cursor-pointer p-2 rounded-full hover:bg-stone-100">
+location_on
+</span>
+
+<span class="material-symbols-outlined cursor-pointer p-2 rounded-full hover:bg-stone-100">
+shopping_basket
+</span>
+
+<span class="material-symbols-outlined cursor-pointer p-2 rounded-full hover:bg-stone-100">
+account_circle
+</span>
+
+</div>
+</div>
+
 </nav>
-<div class="flex items-center gap-4">
-<button class="material-symbols-outlined text-stone-500 hover:bg-stone-100 p-2 rounded-full transition-all duration-200 scale-95 active:opacity-80">shopping_bag</button>
-<button class="material-symbols-outlined text-stone-500 hover:bg-stone-100 p-2 rounded-full transition-all duration-200 scale-95 active:opacity-80">person</button>
-</div>
-</div>
 </header>
 <main class="max-w-[1280px] mx-auto px-6 py-12">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
@@ -227,7 +286,7 @@
 </div>
 <div class="flex flex-col justify-between py-1">
 <div>
-<h4 class="font-body-lg text-body-lg font-bold text-primary">Kaos Cowok</h4>
+<h4 class="font-body-lg text-body-lg font-bold text-primary">Black plain t-shirt</h4>
 <p class="text-sm text-stone-500">Warna: Earthy Green</p>
 <p class="text-sm text-stone-500">Ukuran: L</p>
 </div>

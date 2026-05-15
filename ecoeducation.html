@@ -107,35 +107,48 @@
 </head>
 <body class="flex flex-col min-h-screen">
 <!-- TopNavBar -->
-<nav class="bg-stone-50/95 dark:bg-stone-950/95 backdrop-blur-sm docked full-width top-0 z-50 border-b border-stone-200 dark:border-stone-800 shadow-[0_2px_10px_-3px_rgba(78,54,41,0.05)] sticky">
-<div class="max-w-[1280px] mx-auto px-12 h-20 flex items-center justify-between w-full">
-<div class="text-2xl font-serif font-bold text-emerald-900 dark:text-emerald-100 cursor-pointer active:scale-95 transition-transform" style=""><img alt="LokFashion Logo" class="h-8 w-auto inline-block align-middle mr-2 object-contain" src="image/logo.jpeg" style="">LokFashion</div>
-<div class="hidden md:flex items-center gap-8">
-<a class="font-serif text-sm tracking-tight text-stone-600 dark:text-stone-400 hover:text-emerald-700 transition-colors" href="home.html">Home</a>
-<a class="font-serif text-sm tracking-tight text-stone-600 dark:text-stone-400 hover:text-emerald-700 transition-colors" href="shop.html" style="">Shop</a>
-<a class="font-serif text-sm tracking-tight text-stone-600 dark:text-stone-400 hover:text-emerald-700 transition-colors" href="mixandmatch.html" style="">Mix &amp; Match</a>
-<a class="font-serif text-sm tracking-tight text-emerald-800 dark:text-emerald-400 border-b-2 border-emerald-800 dark:border-emerald-400 pb-1 font-semibold" href="ecoeducation.html" style="">Eco-Education</a>
+<header class="bg-stone-50/95 dark:bg-stone-950/95 backdrop-blur-sm fixed top-0 w-full z-50 border-b border-stone-200 dark:border-stone-800 shadow-[0_2px_10px_-3px_rgba(78,54,41,0.05)]">
+<nav class="w-full px-8 h-20 flex items-center justify-between relative">
+<!-- KIRI -->
+<div class="flex items-center"><img src="image/logo.jpeg"alt="LokFashion Logo"class="h-12 w-12 object-cover rounded-full"><span class="text-2xl font-serif font-bold text-emerald-900 dark:text-emerald-100">LokFashion</span>
+</a>
 </div>
+<!-- TENGAH -->
+<div class="absolute left-1/2 -translate-x-1/2 hidden md:flex items-center gap-12 font-serif text-base"><a href="home.html"
+class="text-stone-600 hover:text-emerald-700 transition-colors">Home
+</a>
+<a href="shop.html"class="text-stone-600 hover:text-emerald-700 transition-colors">Shop</a>
+<a href="mixandmatch.html"class="text-stone-600 hover:text-emerald-700 transition-colors">Mix & Match
+</a>
+<a href="ecoeducation.html"class="text-emerald-800 border-b-2 border-emerald-800 pb-1 font-semibold">Eco-Education
+</a>
+</a>
+</div>
+<!-- KANAN -->
 <div class="flex items-center gap-6">
-<div class="relative flex items-center bg-stone-100/50 px-3 py-1.5 rounded-full border border-stone-200">
-<span class="material-symbols-outlined text-stone-40₀ text-[2₀px]" style="">search</span>
-<input class="bg-transparent border-none text-xs focus:ring-₀ w-32 font-body-md" placeholder="Search insights..." type="text">
+<!-- Search -->
+<div class="hidden lg:flex items-center bg-stone-100/50 dark:bg-stone-900/50 px-4 py-2 rounded-full border border-outline-variant gap-2">
+<span class="material-symbols-outlined text-stone-500 text-sm">search</span>
+<input
+type="text"placeholder="Cari preloved..."class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-stone-400">
 </div>
-<div class="flex items-center gap-4">
-<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full transition-all duration-200 text-stone-600" style="">location_on</span>
-<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full transition-all duration-200 text-stone-600" style="">shopping_basket</span>
-<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full transition-all duration-200 text-stone-600" style="">account_circle</span>
-</div>
+<!-- Icons -->
+<div class="flex items-center gap-4 text-emerald-800 dark:text-emerald-400"></span><a href="lokasi.html">
+<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full">location_on</span>
+<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full">shopping_basket</span><a href="profil.html">
+<span class="material-symbols-outlined cursor-pointer hover:bg-stone-100/50 p-2 rounded-full">account_circle</span>
+</a>
 </div>
 </div>
 </nav>
-<main class="max-w-[1280px] mx-auto px-12 py-12 flex-grow w-full">
+</header>
+<main class="max-w-[1280px] mx-auto px-12 pt-24 pb-12">
 <!-- Header & Hero Section -->
 <header class="mb-16">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 <div class="lg:col-span-7">
-<span class="font-label-caps text-label-caps text-primary mb-4 block uppercase" style="">The Consciousness Journal</span>
-<h1 class="font-h1 text-h1 text-on-background mb-6" style="">Kurangi Limbah Tekstil, Mulai dari Pilihan Fashion yang Bijak</h1>
+<span class="font-label-caps text-label-caps text-primary mb-4 block uppercase" style="">Jurnal Sirkular</span>
+<h1 class="font-h1 text-h1 text-on-background mb-6" style="">Kurangi Limbah Tekstil, Pakaian Layak Pakai Jangan Berakhir Jadi Limbah</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-8" style=""><strong data-start="385" data-end="690">Industri fashion menghasilkan limbah tekstil yang terus meningkat dan berdampak pada lingkungan. Melalui edukasi dan kesadaran, produk preloved dapat menjadi solusi untuk mengurangi waste serta memperpanjang siklus pakai pakaian. Mari mulai perubahan dari pilihan fashion yang lebih bertanggung jawab.</strong></p>
 <button class="bg-primary text-on-primary px-8 py-4 font-label-caps text-label-caps hover:bg-primary-container transition-all duration-300" style="">MULAI BELAJAR</button>
 </div>
@@ -287,23 +300,25 @@
 </section>
 </main>
 <!-- Footer -->
-<footer class="bg-stone-100 dark:bg-stone-900 w-full border-t border-stone-200 dark:border-stone-800 mt-auto">
+<footer class="bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 mt-auto">
 <div class="max-w-[1280px] mx-auto py-12 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
-<div>
-<div class="text-lg font-serif font-bold text-emerald-900 dark:text-emerald-300 mb-4"><div class="flex items-center gap-2"><img alt="LokFashion Logo" class="h-6 w-auto object-contain" src="image/logo.jpeg" style=""><span class="" style="">LokFashion</span></div></div>
-<p class="font-serif text-xs text-stone-500 dark:text-stone-400 max-w-sm mb-6" style="">Mendukung UMKM lokal dengan kurasi produk berkelanjutan yang menghargai manusia dan planet bumi.</p>
+<div class="flex flex-col gap-6">
+<div class="text-lg font-serif font-bold text-emerald-900 dark:text-emerald-300" style="">LokFashion</div>
+<p class="font-body-md text-stone-500 max-w-sm normal-case tracking-normal" style="">LokFashion berkomitmen untuk membantu pendapatan UMKM lokal dan pengurangan limbah tekstil.</p>
+<div class="font-serif text-xs uppercase tracking-widest text-stone-400" style="">© 2026 LokFashion preloved lokal UMKM</div>
 </div>
-<div class="grid grid-cols-2 gap-4">
-<div class="flex flex-col gap-3">
-<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style=""><br></a>
-<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style=""><br></a>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-emerald-900 dark:text-emerald-300" style="">Jelajahi</span>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Laporan keberlanjutan</a>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Bergabung sebagai penjual</a>
 </div>
-<div class="flex flex-col gap-3">
-<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">© 2026 LokFashion Preloved Local UMKM. Crafted with consciousness.</a>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-emerald-900 dark:text-emerald-300" style="">Dukungan</span>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Kebijakan Pengiriman</a>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Hubungi kami</a>
 </div>
 </div>
 </div>
 </footer>
-<!-- FAB (Suppressed on Education page as per UX Goal, but added contextually for article submission if needed) -->
-<!-- Not rendered based on "Contextual FAB Suppression" rule for Detail/Educational screens -->
 </body></html>

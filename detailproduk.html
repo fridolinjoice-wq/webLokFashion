@@ -111,32 +111,91 @@
 <body class="font-body-md text-on-background">
 <!-- Top Navigation Bar -->
 <header class="bg-stone-50/95 backdrop-blur-sm sticky top-0 z-50 border-b border-stone-200 shadow-[0_2px_10px_-3px_rgba(78,54,41,0.05)]">
-<div class="max-w-[1280px] mx-auto px-12 h-20 flex items-center justify-between w-full">
-<div class="text-2xl font-serif italic font-bold text-emerald-900"><div class="flex items-center gap-2"><img alt="LokFashion Logo" class="w-auto object-contain h-10" src="image/logo.jpeg" style=""><span class="" style="">LokFashion</span></div></div>
-<nav class="hidden md:flex items-center gap-base">
-<a class="text-stone-500 font-serif text-sm tracking-tight px-4 hover:text-emerald-700 transition-colors" href="#" style="">Home</a>
-<a class="text-emerald-800 border-b-2 border-emerald-800 pb-1 font-serif text-sm tracking-tight font-semibold px-4" href="#" style="">Shop</a>
-<a class="text-stone-500 font-serif text-sm tracking-tight px-4 hover:text-emerald-700 transition-colors" href="#" style="">Mix &amp; Match</a>
-<a class="text-stone-500 font-serif text-sm tracking-tight px-4 hover:text-emerald-700 transition-colors" href="#" style="">Eco-Education</a>
+
+<nav class="w-full px-8 h-20 flex items-center justify-between relative">
+
+<!-- KIRI -->
+<div class="flex items-center gap-3">
+<img src="image/logo.jpeg"
+class="h-12 w-12 rounded-full object-cover">
+
+<span class="text-2xl font-serif font-bold text-emerald-900">
+LokFashion
+</span>
+</div>
+
+
+<!-- TENGAH -->
+<div class="absolute left-1/2 -translate-x-1/2 hidden md:flex items-center gap-12 font-serif text-base">
+
+<a href="home.html"
+class="text-stone-600 hover:text-emerald-700">
+Home
+</a>
+
+<a href="shop.html"
+class="text-emerald-800 border-b-2 border-emerald-800 pb-1 font-semibold">
+Shop
+</a>
+
+<a href="mixandmatch.html"
+class="text-stone-600 hover:text-emerald-700">
+Mix & Match
+</a>
+
+<a href="ecoeducation.html"
+class="text-stone-600 hover:text-emerald-700">
+Eco-Education
+</a>
+
+</div>
+
+
+<!-- KANAN -->
+<div class="flex items-center gap-6">
+
+<!-- Search -->
+<div class="hidden lg:flex items-center bg-stone-100/50 px-4 py-2 rounded-full border border-stone-300 gap-2">
+<span class="material-symbols-outlined text-stone-500 text-sm">
+search
+</span>
+
+<input
+type="text"
+placeholder="Cari preloved..."
+class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-stone-400">
+</div>
+
+<!-- Icons -->
+<div class="flex items-center gap-4 text-emerald-800">
+
+<span class="material-symbols-outlined cursor-pointer p-2 rounded-full hover:bg-stone-100">
+location_on
+</span>
+
+<span class="material-symbols-outlined cursor-pointer p-2 rounded-full hover:bg-stone-100">
+shopping_basket
+</span>
+
+<span class="material-symbols-outlined cursor-pointer p-2 rounded-full hover:bg-stone-100">
+account_circle
+</span>
+
+</div>
+</div>
+
 </nav>
-<div class="flex items-center gap-sm">
-<button class="p-2 text-emerald-800 hover:bg-stone-100/50 transition-all cursor-pointer active:scale-95" style="">
-<span class="material-symbols-outlined" style="">location_on</span>
-</button>
-<button class="p-2 text-emerald-800 hover:bg-stone-100/50 transition-all cursor-pointer active:scale-95" style="">
-<span class="material-symbols-outlined" style="">shopping_basket</span>
-</button>
-<button class="p-2 text-emerald-800 hover:bg-stone-100/50 transition-all cursor-pointer active:scale-95" style="">
-<span class="material-symbols-outlined" style="">account_circle</span>
-</button>
-</div>
-</div>
 </header>
-<main class="max-w-[1280px] mx-auto px-12 py-12">
+
+
+<main class="max-w-[1280px] mx-auto px-12 pt-10 pb-12">
+
 <a href="shop.html" class="flex items-center gap-1 text-emerald-800 mb-4 hover:underline">
-  <span class="material-symbols-outlined">arrow_back</span>
-  Kembali
-</a> 
+<span class="material-symbols-outlined text-[20px]">
+arrow_back
+</span>
+Kembali
+</a>
 
 <!-- Breadcrumbs -->
 <nav class="flex items-center gap-xs mb-8 text-on-surface-variant font-label-caps">
@@ -144,7 +203,7 @@
 <span class="material-symbols-outlined text-[14px]" style="">chevron_right</span>
 <a class="hover:text-primary" href="#" style="">Baju Pria</a>
 <span class="material-symbols-outlined text-[14px]" style="">chevron_right</span>
-<span class="text-primary" style="">Kaos Cowok</span>
+<span class="text-primary" style="">Black plain t-shirt</span>
 </nav>
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
 <!-- Image Gallery Section -->
@@ -183,7 +242,7 @@
 <span class="font-bold text-on-background ml-1" style="">4.8</span>
 <span class="text-stone-400 mx-1" style="">|</span>
 <button class="text-on-surface-variant hover:text-primary transition-colors underline decoration-stone-300 underline-offset-4" style="">12 Reviews</button>
-</div><h1 class="font-h1 text-h1 text-on-background mb-xs" style="">Kaos Cowok&nbsp;</h1>
+</div><h1 class="font-h1 text-h1 text-on-background mb-xs" style="">Black plain t-shirt</h1>
 <p class="font-h3 text-h3 text-primary mb-lg" style="">Rp 35.000</p>
 <div class="space-y-md border-y border-stone-200 py-lg mb-lg">
 <div class="flex justify-between items-center">
@@ -208,10 +267,10 @@
 <img class="w-full h-full object-cover" data-alt="Portrait of a smiling local artisan maker in their workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiZAXLnlc1-TkCzzr5ce68gATXx5tbuTNE2i-K12LViaSf3K2-SrTD6cdR3FZ_GELFwcMXoq21k6fVUPLU6dHDP0py9pEn-l-OyjjGrEX5gajWNB7ec5O_HSvqRx37EEX5eN4v9qRif_UTNnpSwHgJh31860j_E1RYThgJJ5PLAoJ8wtq1ebFd2xgoJcSF5z73BEaDtEyWCYKuiwm_x6bZ--QdTyWwwzTyO8wDfxqo7kpC3yEJRbJ8VjEHpbGQyzLRuOTxzeCXk_g" style="">
 </div>
 <div class="flex-grow">
-<h4 class="font-h3 text-[18px] text-on-background" style="">Kicaumania.preloved</h4>
-<p class="text-on-surface-variant text-sm" style="">Verified Local Maker • 4.9 Rating</p>
+<h4 class="font-h3 text-[18px] text-on-background" style="">Kicaumania</h4>
+<p class="text-on-surface-variant text-sm" style="">Lokseller Terverivikasi • 4.9 Rating</p>
 </div>
-<button class="text-primary font-label-caps text-xs hover:underline" style="">View Shop</button>
+<button class="text-primary font-label-caps text-xs hover:underline" style="">Lihat Toko</button>
 </div>
 <!-- Action Buttons -->
 <div class="flex flex-col gap-sm mt-auto">
@@ -229,7 +288,7 @@
 <span class="material-symbols-outlined text-primary" style="">eco</span>
 <span class="font-label-caps text-primary" style="">Eco Impact Score</span>
 </div>
-<p class="text-xs text-on-surface-variant" style="">By choosing preloved, you saved approximately 2,700 liters of water and reduced carbon emissions by 85% compared to buying new.</p>
+<p class="text-xs text-on-surface-variant" style="">Dengan memilih barang preloved, Anda telah menghemat sekitar 2.700 liter air dan mengurangi emisi karbon sebesar 85% dibandingkan membeli yang baru.</p>
 </div>
 </div>
 </div>
@@ -237,7 +296,7 @@
 <section class="mt-xl border-t border-stone-200 pt-xl">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
 <div>
-<h2 class="font-h2 text-h2 mb-md" style="">Product Story</h2>
+<h2 class="font-h2 text-h2 mb-md" style="">Tentang Produk</h2>
 <div class="space-y-md text-on-surface-variant leading-relaxed">
 <p class="" style=""><p data-start="383" data-end="588" class="" style="">Kaos polos warna hitam dengan desain simpel dan elegan, cocok digunakan untuk aktivitas sehari-hari maupun outfit santai. Memiliki aksen garis putih di bagian bahu yang memberikan kesan stylish dan modern.</p>
 <p data-start="590" data-end="718" class="" style="">Bahan lembut, tidak panas, dan nyaman dipakai seharian. Cocok dipadukan dengan jeans, celana pendek, atau outfit casual lainnya.</p></p>
@@ -288,8 +347,8 @@ Fit: Regular fit</li></p>
 <!-- Related Products Section -->
 <section class="mt-xl border-t border-stone-200 pt-xl">
 <div class="flex justify-between items-center mb-lg">
-<h2 class="font-h2 text-h2" style="">Reviews</h2>
-<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-xs hover:opacity-90" style="">Write a Review</button>
+<h2 class="font-h2 text-h2" style="">Ulasan</h2>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-xs hover:opacity-90" style="">Tulis Ulasan</button>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
 <!-- Review 1 -->
@@ -297,7 +356,7 @@ Fit: Regular fit</li></p>
 <div class="flex justify-between items-start mb-sm">
 <div class="flex flex-col">
 <span class="font-bold" style="">Andi S.</span>
-<span class="text-xs text-stone-500" style="">Verified Purchase • 2 weeks ago</span>
+<span class="text-xs text-stone-500" style="">Pembelian Terverifikasi • 2 minggu yang lalu</span>
 </div>
 <div class="flex text-amber-500">
 <span class="material-symbols-outlined text-[16px] fill-1" style="">star</span>
@@ -314,7 +373,7 @@ Fit: Regular fit</li></p>
 <div class="flex justify-between items-start mb-sm">
 <div class="flex flex-col">
 <span class="font-bold" style="">Budi W.</span>
-<span class="text-xs text-stone-500" style="">Verified Purchase • 1 month ago</span>
+<span class="text-xs text-stone-500" style="">Pembelian Terverifikasi • 1 bulan yang lalu</span>
 </div>
 <div class="flex text-amber-500">
 <span class="material-symbols-outlined text-[16px] fill-1" style="">star</span>
@@ -330,16 +389,16 @@ Fit: Regular fit</li></p>
 </section><section class="mt-xl pt-xl">
 <div class="flex justify-between items-end mb-lg">
 <div>
-<span class="font-label-caps text-on-surface-variant" style="">Curated for you</span>
-<h2 class="font-h2 text-h2" style="">Related Products</h2>
+<span class="font-label-caps text-on-surface-variant" style="">Dikurasi untuk Anda</span>
+<h2 class="font-h2 text-h2" style="">Produk Terkait</h2>
 </div>
-<button class="text-primary font-label-caps border-b border-primary hover:text-primary-container transition-colors" style="">View All</button>
+<button class="text-primary font-label-caps border-b border-primary hover:text-primary-container transition-colors" style="">Lihat semua</button>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-gutter">
 <!-- Related Item 1 -->
 <div class="group cursor-pointer">
 <div class="aspect-[3/4] bg-surface-container mb-sm relative overflow-hidden rounded-lg">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Artisan crafted batik patterned shirt in blue and white" src="https://tse3.mm.bing.net/th/id/OIP.cg5C5_FQxkVfYCffzVeuyQHaHa?pid=Api&amp;P=0&amp;h=180" style="">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Blue and white batik patterned shirt" src="https://tse3.mm.bing.net/th/id/OIP.cg5C5_FQxkVfYCffzVeuyQHaHa?pid=Api&amp;P=0&amp;h=180" style="">
 <div class="absolute top-3 right-3 w-8 h-8 bg-white/90 backdrop-blur rounded-full flex items-center justify-center">
 <span class="material-symbols-outlined text-[18px] text-emerald-800" style="">eco</span>
 </div>
@@ -381,36 +440,24 @@ Fit: Regular fit</li></p>
 </section>
 </main>
 <!-- Footer -->
-<footer class="bg-stone-100 dark:bg-stone-900 w-full border-t border-stone-200 mt-auto">
+<footer class="bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 mt-auto">
 <div class="max-w-[1280px] mx-auto py-12 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
-<div>
-<div class="text-lg font-serif font-bold text-emerald-900 mb-4"><div class="flex items-center gap-2"><img alt="LokFashion Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujvaXFnz3PEhwCIF-Rl4VTPvJTWzzkOd0FIyVCgjz6Qm07LB0P_yqao6CtE3tsyxG2gzxHIze7VUgITjnH66boerF2xB7UcjaGF48F0x4NMK1-f6H_3EMsLwLs-wDn3P2jKJAmEYPAD0NDbZ4-t5Hhia1yz6RrncDTKovS4SSBkmGMNL57FHkDimqoEFL1NG59m1oG8a0MmyMz00RVhgbCe7ugXKxjlvlWxyuXrDdvpUBBvI37TXUBzCAuPeSqNOc_xFVTAw5qI" style=""><span class="" style="">LokFashion</span></div></div>
-<p class="text-stone-500 text-xs uppercase tracking-widest leading-relaxed max-w-sm mb-6" style="">
-                    Empowering local UMKM artisans through conscious commerce and sustainable storytelling.
-                </p>
-<div class="flex gap-4">
-<a class="text-stone-500 hover:text-emerald-700 transition-opacity" href="#" style=""><span class="material-symbols-outlined" style="">social_leaderboard</span></a>
-<a class="text-stone-500 hover:text-emerald-700 transition-opacity" href="#" style=""><span class="material-symbols-outlined" style="">camera_alt</span></a>
-</div>
+<div class="flex flex-col gap-6">
+<div class="text-lg font-serif font-bold text-emerald-900 dark:text-emerald-300" style="">LokFashion</div>
+<p class="font-body-md text-stone-500 max-w-sm normal-case tracking-normal" style="">LokFashion berkomitmen untuk membantu pendapatan UMKM lokal dan pengurangan limbah tekstil.</p>
+<div class="font-serif text-xs uppercase tracking-widest text-stone-400" style="">© 2026 LokFashion preloved lokal UMKM</div>
 </div>
 <div class="grid grid-cols-2 gap-8">
-<div class="flex flex-col gap-3">
-<h5 class="font-label-caps text-on-background mb-2" style="">Shop</h5>
-<a class="text-stone-500 text-xs uppercase tracking-widest hover:text-emerald-700" href="#" style="">Sustainability Report</a>
-<a class="text-stone-500 text-xs uppercase tracking-widest hover:text-emerald-700" href="#" style="">Join as Seller</a>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-emerald-900 dark:text-emerald-300" style="">Jelajahi</span>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Laporan keberlanjutan</a>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Bergabung sebagai penjual</a>
 </div>
-<div class="flex flex-col gap-3">
-<h5 class="font-label-caps text-on-background mb-2" style="">Help</h5>
-<a class="text-stone-500 text-xs uppercase tracking-widest hover:text-emerald-700" href="#" style="">Shipping Policy</a>
-<a class="text-stone-500 text-xs uppercase tracking-widest hover:text-emerald-700" href="#" style="">Contact Us</a>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-emerald-900 dark:text-emerald-300" style="">Dukungan</span>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Kebijakan Pengiriman</a>
+<a class="font-serif text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400 hover:text-emerald-700 transition-opacity" href="#" style="">Hubungi kami</a>
 </div>
-</div>
-</div>
-<div class="max-w-[1280px] mx-auto px-12 pb-8 border-t border-stone-200/50 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-<span class="text-stone-500 font-serif text-xs uppercase tracking-widest" style="">© 2026 LokFashion Local UMKM. Crafted with consciousness.</span>
-<div class="flex gap-sm">
-<span class="material-symbols-outlined text-stone-400" style="">payments</span>
-<span class="material-symbols-outlined text-stone-400" style="">credit_card</span>
 </div>
 </div>
 </footer>
